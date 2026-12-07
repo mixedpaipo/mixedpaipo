@@ -35,7 +35,7 @@ Estudiante de **5° año de Ingeniería Civil en Informática** en la **USM**. M
 
 ---
 
-## 🎮 Proyectos actuales
+## 🗡️ En combate ahora
 
 ### 💎 VetaSearch
 **Full-stack developer + marketing.** Después de la feria de software seguimos llevando la idea a realidad: código de día, estrategia de noche = caos controlado pero funcional.
